@@ -4,8 +4,11 @@ Tự viết bằng lời của bạn, kể cả khi nhóm chiếu chung một b�
 
 ## Slide 1 · Kết luận
 
-<!-- Câu đầu tiên: quyết định + giá bán + 1 lý do bằng số. Ví dụ dạng câu: "Đề xuất [Làm / Thử nghiệm nhỏ … / Dừng], giá [số và cách tính tiền], vì [một con số chính]." Thử nghiệm nhỏ thì ghi quy mô và thời hạn. -->
+Đề xuất **Thử nghiệm nhỏ 6 tháng với 12 văn phòng kế toán**, giá gói kết hợp 1.990.000 đồng/tháng gồm 1.000 hoá đơn, vượt 2.200 đồng/hoá đơn, vì kịch bản cơ sở có NPV 24 tháng +935 triệu nhưng kịch bản xấu hết tiền ở tháng 7.
 
+- Mỗi khách có lãi: biên gộp 68,8%, LTV ÷ CAC 10,1, hoàn vốn CAC 3,3 tháng.
+- Công ty thì mỏng: tiền mặt thấp nhất kịch bản cơ sở chỉ 173 triệu, hoàn vốn dự án ở tháng 21.
+- Mở rộng khi: sau 6 tháng doanh thu bình quân ≥ 3,71 triệu/văn phòng và văn phòng lớn không bỏ đi.
 
 ## Slide 2 · Bằng chứng
 
@@ -13,20 +16,23 @@ Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ �
 
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
-| Chi phí mỗi việc | <!-- Điền --> | Sheet 1, B24 |
-| Biên lợi nhuận gộp | <!-- Điền --> | Sheet 4, C7 |
-| LTV ÷ CAC | <!-- Điền --> | Sheet 4, C11 |
-| LTV ÷ CAC, kịch bản xấu | <!-- Điền --> | Sheet 4, D11 |
-| Hoàn vốn CAC (tháng) | <!-- Điền --> | Sheet 4, C12 |
-| Hoàn vốn CAC (tháng), kịch bản xấu | <!-- Điền --> | Sheet 4, D12 |
-| NPV 24 tháng | <!-- Điền --> | Sheet 5, C44 |
-| NPV 24 tháng, kịch bản xấu | <!-- Điền --> | Sheet 5, D44 |
-| Tháng hết tiền, kịch bản xấu | <!-- Điền: số tháng, hoặc "không hết tiền" --> | Sheet 5, D47 |
+| Chi phí mỗi việc | 704 đồng/hoá đơn (AI 254 · người kiểm tra 250 · khác 200) | Sheet 1, B24 |
+| Biên lợi nhuận gộp | 68,8% | Sheet 4, C7 |
+| LTV ÷ CAC | 10,1 lần | Sheet 4, C11 |
+| LTV ÷ CAC, kịch bản xấu | 2,6 lần | Sheet 4, D11 |
+| Hoàn vốn CAC (tháng) | 3,3 tháng | Sheet 4, C12 |
+| Hoàn vốn CAC (tháng), kịch bản xấu | 8,0 tháng | Sheet 4, D12 |
+| NPV 24 tháng | 935 triệu đồng | Sheet 5, C44 |
+| NPV 24 tháng, kịch bản xấu | −5.002 triệu đồng | Sheet 5, D44 |
+| Tháng hết tiền, kịch bản xấu | tháng 7 | Sheet 5, D47 |
 
 ## Slide 3 · Rủi ro
 
-<!-- Biến nguy hiểm nhất (sheet 5, B66) và vì sao nó dễ thay đổi; luật xử lý NẾU – TRONG – THÌ – KHÔNG THÌ (sheet 7, câu 4); mức cảnh báo bạn sẽ theo dõi. -->
+**Biến nguy hiểm nhất: doanh thu bình quân mỗi văn phòng.** Giảm 20% là NPV từ +935 triệu xuống −1.965 triệu. Biến này dễ trượt vì 65% doanh thu đến từ văn phòng lớn, nhóm đang trả 8,59 triệu/tháng, bằng 107% lương một nhân viên nhập liệu; nếu họ bỏ đi và chỉ còn văn phòng nhỏ thì NPV −3.827 triệu.
 
+**Luật xử lý:** NẾU doanh thu bình quân dưới 3,71 triệu đồng/văn phòng/tháng TRONG 2 tháng liên tiếp trên ít nhất 10 văn phòng THÌ dừng ký thêm khách, thiết kế lại bậc giá cho văn phòng lớn (gói năm có cam kết khối lượng) KHÔNG THÌ không hạ phí vượt dưới giá sàn 2.113 đồng/hoá đơn và không bán gói không giới hạn.
+
+**Mức cảnh báo theo dõi hằng tuần:** doanh thu bình quân 3,71 triệu · biên gộp 62,3% · CAC tối đa 11,1 triệu · khách mới tháng đầu tối thiểu 10 văn phòng · chi phí cố định tối đa 245 triệu/tháng. Kịch bản xấu hết tiền tháng 7: hoãn tuyển, giữ chi phí cố định 200 triệu/tháng, cắt giảm chi demo nếu khách mới dưới 10 văn phòng/tháng sau tháng 3.
 
 ## Link slide của nhóm (nếu có)
 
